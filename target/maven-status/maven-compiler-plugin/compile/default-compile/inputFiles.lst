@@ -1,0 +1,13 @@
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\com\mycompany\biblioteca\Biblioteca.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\dao\EmprestimoDAO.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\dao\LivroDAO.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\dao\UsuarioDAO.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\database\DatabaseManager.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\gui\EmprestimoGUI.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\gui\LivroGUI.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\gui\MainMenu.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\gui\RelatoriosGUI.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\gui\UsuarioGUI.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\models\Emprestimo.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\models\Livro.java
+D:\DayaneThees\Documents\NetBeansProjects\Biblioteca-main\src\main\java\models\Usuario.java
